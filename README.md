@@ -38,4 +38,4 @@ This repo contains all my **projects, mini experiments, and practice exercises**
 ---
 
 ## 📸 Preview
-*(Add screenshots of your projects here later)*  
+*(Add screenshots of projects here later)*  
